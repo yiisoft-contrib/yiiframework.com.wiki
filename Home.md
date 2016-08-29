@@ -78,7 +78,6 @@ Redirect pages are bridge-type pages, that redirects to other pages.
 |----------|-------|-------|-----|:-----:|
 | Common | Redirect Page | [[site/redirect|action-site_redirect]] | [`/<url:doc/terms>`](http://yiiframework.domain-na.me/doc/terms) [`/<url:about|performance|demos|doc>`](http://yiiframework.domain-na.me/about) | |
 | News | News Article by ID | [[news/view|action-news_view]] | [`/news/<id:/d+>`](http://yiiframework.domain-na.me/news/1) | |
-| Documentation | Guide & Blog article Image | [[guide/image|action-guide_image]] | [`/doc/<type:guide|blog>/<version://d//.//d>/<language:[//w//-]+>/images/<image>`](http://yiiframework.domain-na.me/doc/guide/2.0/en/images/application-structure.png) | |
 | Documentation | Guide Page Redirect | [[guide/redirect|action-guide_redirect]] | [`/doc-2.0/guide-<section:[A-z0-9\\.\\-]+>.html`](http://yiiframework.domain-na.me/doc-2.0/guide-intro-yii.html) | |
 | Documentation | Guide short url entry | [[guide/entry|action-guide_entry]] | [`/doc/guide/<version:\\d\\.\\d>`](http://yiiframework.domain-na.me/doc/guide/2.0) [`/doc/guide`](http://yiiframework.domain-na.me/doc/guide) | |
 | Documentation | Blog short url entry | [[guide/blog-entry|action-guide_blog-entry]] | [`/doc/blog/<version:\\d\\.\\d>`](http://yiiframework.domain-na.me/doc/blog/2.0) [`/doc/blog`](http://yiiframework.domain-na.me/doc/blog) | |
